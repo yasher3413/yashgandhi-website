@@ -4,7 +4,7 @@ import { projects, specs } from '@/content';
 
 const Projects = () => (
   <Hole id="projects" n={4} name="Projects" par={3} yards="187" spec={specs.projects} labels={projects.map((p) => p.title.split(' ')[0])} side="right">
-    <p className="text-lg text-mist max-w-[52ch]">Here are some of my recent projects. Click on a project to view its GitHub repository.</p>
+    <p className="text-lg text-mist max-w-[52ch]">Here are some of my recent projects. Click on a project to see it live or view its code.</p>
     <ul className="mt-10">
       {projects.map((p) => (
         <li key={p.title} data-shot className="border-t border-chalk/15">
@@ -14,7 +14,7 @@ const Projects = () => (
                 {p.title}
               </h3>
               <span className="mt-2 shrink-0 text-sm text-moss group-hover:text-chalk transition-colors flex items-center gap-2">
-                GitHub
+                {p.linkLabel}
                 <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
                   <path d="M3 9L9 3M4 3h5v5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
                 </svg>

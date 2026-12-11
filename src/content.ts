@@ -59,22 +59,25 @@ export const experiences = [
 
 export const projects = [
   {
+    title: 'Puckquake',
+    description: "A live map of the NHL where every goal is an earthquake. Each goal sends a shockwave out from its arena, and every team's playoff odds shift as a Rust simulator reruns the rest of the season 20,000 times.",
+    link: 'https://puckquake.com',
+    linkLabel: 'Visit',
+    tags: ['Rust', 'Python', 'TypeScript', 'React', 'WebAssembly'],
+  },
+  {
     title: 'FlipperClaw',
     description: "An open-source pocket AI agent. A Flipper Zero is the screen and controls, an ESP32-S3 is the brain. LLM replies stream straight to the Flipper, and the agent can use its NFC, Sub-GHz and IR radios as tools.",
     link: 'https://github.com/yasher3413/flipperclaw',
+    linkLabel: 'GitHub',
     tags: ['C++', 'C', 'ESP32-S3', 'Flipper Zero', 'LLM agents'],
   },
   {
     title: 'twig',
     description: 'A lightweight macOS browser for people who keep 100+ tabs open. Built on the native webview instead of bundled Chromium, it puts idle tabs to sleep so they cost nothing until you come back to them.',
     link: 'https://github.com/yasher3413/twig',
+    linkLabel: 'GitHub',
     tags: ['Rust', 'TypeScript', 'Tauri 2', 'macOS'],
-  },
-  {
-    title: 'Personal Assistant',
-    description: 'A personal assistant that can help you with your daily tasks, schedule events, search the web, and answer your questions.',
-    link: 'https://github.com/yasher3413/personal-agent',
-    tags: ['TypeScript', 'Next.js', 'Anthropic Claude API', 'Vercel'],
   },
 ];
 
